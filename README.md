@@ -1,41 +1,7 @@
-# Employee Management System REST API
-
-## Requirements
-- JDK 17 or later
-- Eclipse IDE with Spring Tools (or Maven support)
-- MySQL Server
-
-## Configure MySQL
-Open `src/main/resources/application.properties` and replace `CHANGE_ME` with your MySQL password. The database `employee_db` is created automatically.
-
-## Import into Eclipse
-1. Extract the ZIP.
-2. Open Eclipse and choose **File → Import → Maven → Existing Maven Projects**.
-3. Browse to the `employee-management-api` folder and select `pom.xml`.
-4. Finish, wait for Maven dependencies to download.
-5. Run `EmployeeManagementApiApplication.java` as **Java Application** or **Spring Boot App**.
-
-## API endpoints
-Base URL: `http://localhost:8080/api/v1/employees`
-
-| Method | URL | Purpose |
-|---|---|---|
-| POST | `/api/v1/employees` | Add employee (201) |
-| GET | `/api/v1/employees` | Display all employees (200) |
-| GET | `/api/v1/employees/{empNo}` | Get one employee (200) |
-| PUT | `/api/v1/employees/{empNo}` | Update employee (200) |
-| DELETE | `/api/v1/employees/{empNo}` | Delete employee (204) |
-| GET | `/api/v1/employees/reports/prefix?letter=A` | Name prefix report |
-| GET | `/api/v1/employees/reports/experience?years=3` | Employees who joined before the cutoff date |
-| GET | `/api/v1/employees/reports/salary?minSalary=30000` | Salary greater than or equal to amount |
-
-## Sample POST JSON
-```json
-{
-  "empName": "Ananya Rao",
-  "doj": "2023-06-15",
-  "gender": "Female",
-  "bsalary": 45000.00
-}
-```
-Dates use `yyyy-MM-dd`. Employee number is generated automatically.
+<img width="1900" height="908" alt="Screenshot 2026-12-01 180416" src="https://github.com/user-attachments/assets/e0b71718-7a97-4cc0-b71b-a937fe8481af" />
+<img width="1917" height="915" alt="Screenshot 2026-12-01 180350" src="https://github.com/user-attachments/assets/d38e9937-c030-477c-bbc2-1e6e589835b7" />
+<img width="1910" height="920" alt="Screenshot 2026-12-01 180321" src="https://github.com/user-attachments/assets/94226860-458e-43ad-a2ec-7e0c70a32c49" />
+<img width="1917" height="920" alt="Screenshot 2026-12-01 180254" src="https://github.com/user-attachments/assets/7a818657-0ba5-4dac-b525-d3c7b99e2118" />
+<img width="1917" height="911" alt="Screenshot 2026-12-01 180157" src="https://github.com/user-attachments/assets/06f26ca1-fca8-4d5b-8557-64ca9d55f531" />
+<img width="1917" height="917" alt="Screenshot 2026-12-01 180140" src="https://github.com/user-attachments/assets/f37d82e7-3995-4ac6-9dec-9d9c4a048a42" />
+<img width="1917" height="910" alt="Screenshot 2026-12-01 180035" src="https://github.com/user-attachments/assets/def0f949-796d-4034-82b3-da5dc280907d" />
